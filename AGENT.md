@@ -1,1 +1,1 @@
-Make a markdown to html converter. Convert an input markdown txt from stdin and output the html text on the stdout. Write unittests for the program.
+Make a markdown to html converter. Convert an input markdown txt from stdin and output the html text on the stdout. Write unit tests for the program. Make the program in python and do not use an md to html converter library!
